@@ -1,0 +1,8 @@
+# outputs
+logs/
+backup/
+
+# editor/os
+.vscode/
+.DS_Store
+Thumbs.db
